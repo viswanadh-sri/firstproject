@@ -20,8 +20,8 @@ import pytest
 import pytest_asyncio
 from bson import ObjectId
 
-from app.main import app
-from app.routers import auth
+from backend.main import app
+from backend.routers import auth
 
 pytestmark = pytest.mark.asyncio
 

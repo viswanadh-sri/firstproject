@@ -6,9 +6,9 @@ import pytest
 import pytest_asyncio
 from bson import ObjectId
 
-from app.main import app
-from app.routers import auth, virustotal
-from app.services.virustotal import VirusTotalService
+from backend.main import app
+from backend.routers import auth, virustotal
+from backend.services.virustotal import VirusTotalService
 
 pytestmark = pytest.mark.asyncio
 

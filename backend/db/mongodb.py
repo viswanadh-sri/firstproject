@@ -1,6 +1,6 @@
 from pymongo import MongoClient
 
-from app.core.config import settings
+from backend.core.config import settings
 
 client: MongoClient | None = None
 database = None

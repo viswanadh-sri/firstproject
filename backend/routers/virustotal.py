@@ -5,9 +5,9 @@ from flask import Blueprint, jsonify, request
 from pymongo.errors import PyMongoError
 from werkzeug.exceptions import BadRequest, InternalServerError
 
-from app.db.mongodb import get_database
-from app.routers.auth import current_user
-from app.services.virustotal import VirusTotalError, VirusTotalService, file_size
+from backend.db.mongodb import get_database
+from backend.routers.auth import current_user
+from backend.services.virustotal import VirusTotalError, VirusTotalService, file_size
 
 virustotal_bp = Blueprint("virustotal", __name__, url_prefix="/virustotal")
 service = VirusTotalService()

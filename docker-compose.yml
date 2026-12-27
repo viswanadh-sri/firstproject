@@ -6,8 +6,8 @@ services:
     container_name: flask_backend
     env_file:
       - .env
-    ports:
-      - "5000:5000"
+    expose:
+      - "5000"
     networks:
       - app_network
     restart: unless-stopped

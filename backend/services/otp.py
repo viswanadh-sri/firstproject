@@ -7,8 +7,8 @@ from datetime import UTC, datetime, timedelta
 from email.message import EmailMessage
 from typing import Any
 
-from app.core.config import settings
-from app.db.mongodb import get_database
+from backend.core.config import settings
+from backend.db.mongodb import get_database
 
 logger = logging.getLogger(__name__)
 

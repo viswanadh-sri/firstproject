@@ -3,8 +3,8 @@ import smtplib
 from flask import Blueprint, jsonify
 from werkzeug.exceptions import BadRequest, ServiceUnavailable
 
-from app.services.otp import create_and_send_otp, verify_otp
-from app.routers.auth import _email, _json_payload
+from backend.services.otp import create_and_send_otp, verify_otp
+from backend.routers.auth import _email, _json_payload
 
 otp_bp = Blueprint("otp", __name__, url_prefix="/otp")
 

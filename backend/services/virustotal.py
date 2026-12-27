@@ -3,7 +3,7 @@ from typing import Any, BinaryIO
 
 import httpx
 
-from app.core.config import settings
+from backend.core.config import settings
 
 DIRECT_UPLOAD_LIMIT = 32 * 1024 * 1024
 MAX_FILE_SIZE = 650 * 1024 * 1024

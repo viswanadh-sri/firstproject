@@ -8,11 +8,11 @@ from pathlib import Path
 from flask import Flask, jsonify, render_template
 from flask_cors import CORS
 
-from app.core.config import settings
-from app.db.mongodb import close_mongo, connect_to_mongo
-from app.routers.auth import auth_bp
-from app.routers.otp import otp_bp
-from app.routers.virustotal import virustotal_bp, service
+from backend.core.config import settings
+from backend.db.mongodb import close_mongo, connect_to_mongo
+from backend.routers.auth import auth_bp
+from backend.routers.otp import otp_bp
+from backend.routers.virustotal import virustotal_bp, service
 
 
 def initialize_app() -> None:

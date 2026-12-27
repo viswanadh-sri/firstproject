@@ -4,7 +4,7 @@ from secrets import token_urlsafe
 import bcrypt
 from jose import JWTError, jwt
 
-from app.core.config import settings
+from backend.core.config import settings
 
 
 def hash_password(password: str) -> str:

@@ -8,15 +8,15 @@ from bson import ObjectId
 from flask import Blueprint, jsonify, request
 from werkzeug.exceptions import BadRequest, Conflict, Forbidden, Unauthorized
 
-from app.core.config import settings
-from app.core.security import (
+from backend.core.config import settings
+from backend.core.security import (
     create_access_token,
     decode_access_token,
     hash_password,
     verify_password,
 )
-from app.db.mongodb import get_database
-from app.services.otp import consume_otp, create_and_send_otp
+from backend.db.mongodb import get_database
+from backend.services.otp import consume_otp, create_and_send_otp
 
 auth_bp = Blueprint("auth", __name__, url_prefix="/auth")
 logger = logging.getLogger(__name__)
